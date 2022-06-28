@@ -35,6 +35,13 @@
 
 ![image](https://user-images.githubusercontent.com/77583940/175827262-0aa6e114-660c-4fb1-9eca-0fc5b379f4db.png)
 
+# Интерфейс приложения
+
+![image](https://user-images.githubusercontent.com/77583940/176221172-f8a80422-24a6-4d20-9607-5efd844e15d2.png)
+![image](https://user-images.githubusercontent.com/77583940/176221214-596867f7-e2ae-4e26-8378-5e74f520d208.png)
+
+
+
 # Тест-кейс
 
 ![image](https://user-images.githubusercontent.com/77583940/176215911-41313c55-784a-463d-8505-58c5c03e7731.png)
