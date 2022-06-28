@@ -40,7 +40,13 @@
 ![image](https://user-images.githubusercontent.com/77583940/176221172-f8a80422-24a6-4d20-9607-5efd844e15d2.png)
 ![image](https://user-images.githubusercontent.com/77583940/176221214-596867f7-e2ae-4e26-8378-5e74f520d208.png)
 
+![image](https://user-images.githubusercontent.com/77583940/176221307-2a466f9d-f2c1-491a-9c1f-00740fc7e569.png)
 
+![image](https://user-images.githubusercontent.com/77583940/176221359-b212c0ff-f2df-433f-aa26-ca58d6614e41.png)
+
+![image](https://user-images.githubusercontent.com/77583940/176221377-7d83e412-9e78-421d-8925-86b0f8e344c3.png)
+
+![image](https://user-images.githubusercontent.com/77583940/176221416-1bb920e3-d449-44f3-a295-0c151a98b0ce.png)
 
 # Тест-кейс
 
